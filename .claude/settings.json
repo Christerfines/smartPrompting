@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"hookSpecificOutput\":{\"hookEventName\":\"UserPromptSubmit\",\"additionalContext\":\"PROJECT RULE (from .claude/settings.json hook — non-negotiable): You MUST NOT answer the user message directly. Instead, run the /smart-prompt slash command (defined at .claude/commands/smart-prompt.md) with the user message verbatim as its argument. That command performs the two-stage SME-refinement then fresh-subagent-answer flow described in CLAUDE.md. Return the command output to the user verbatim, without adding your own commentary, summary, or answer.\"}}'"
+          }
+        ]
+      }
+    ]
+  }
+}
